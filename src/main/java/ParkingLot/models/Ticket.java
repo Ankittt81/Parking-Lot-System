@@ -61,8 +61,8 @@ public class Ticket extends BaseModel {
         this.parkingSlot = parkingSlot;
     }
 
-    public FeeCalculationStrategyType getFeeCalculationStrategyType() {
-        return feeCalculationStrategyType;
+    public FeeCalculationStrategyType getFeeCalculationStrategyType(FeeCalculationStrategyType feeCalculationStrategyType) {
+        return this.feeCalculationStrategyType;
     }
 
     public void setFeeCalculationStrategyType(FeeCalculationStrategyType feeCalculationStrategyType) {

@@ -2,6 +2,7 @@ package main.java.ParkingLot.dtos;
 
 public class IssueTicketResponse {
     private long ticketId;
+    public String slotNumber;
     private ResponseStatus responseStatus;
     private String failureMessage;
 
@@ -10,10 +11,19 @@ public class IssueTicketResponse {
 
     }
 
-    public IssueTicketResponse(long ticketId, ResponseStatus responseStatus, String failureMessage) {
+    public IssueTicketResponse(long ticketId, ResponseStatus responseStatus, String failureMessage, String slotNumber) {
         this.ticketId = ticketId;
+        this.slotNumber = slotNumber;
         this.responseStatus = responseStatus;
         this.failureMessage = failureMessage;
+    }
+
+    public String getSlotNumber() {
+        return slotNumber;
+    }
+
+    public void setSlotNumber(String slotNumber) {
+        this.slotNumber = slotNumber;
     }
 
     public long getTicketId() {

@@ -1,11 +1,22 @@
 package main.java.ParkingLot.models;
 
 import java.util.List;
+import java.util.Set;
 
 public class ParkingSlot extends BaseModel {
     private String parkingSlotNumber;
     private ParkingSlotStatus parkingSlotStatus;
-    private List<VehicleType> allowedVehicleTypes;
+    private Set<VehicleType> allowedVehicleTypes;
+    private ParkingFloor parkingFloor;
+
+
+    public ParkingFloor getParkingFloor() {
+        return parkingFloor;
+    }
+
+    public void setParkingFloor(ParkingFloor parkingFloor) {
+        this.parkingFloor = parkingFloor;
+    }
 
     public String getParkingSlotNumber() {
         return parkingSlotNumber;
@@ -23,11 +34,11 @@ public class ParkingSlot extends BaseModel {
         this.parkingSlotStatus = parkingSlotStatus;
     }
 
-    public List<VehicleType> getAllowedVehicleTypes() {
+    public Set<VehicleType> getAllowedVehicleTypes() {
         return allowedVehicleTypes;
     }
 
-    public void setAllowedVehicleTypes(List<VehicleType> allowedVehicleTypes) {
+    public void setAllowedVehicleTypes(Set<VehicleType> allowedVehicleTypes) {
         this.allowedVehicleTypes = allowedVehicleTypes;
     }
 }

@@ -1,5 +1,8 @@
 package main.java.ParkingLot.models;
 
+import main.java.ParkingLot.strategies.FeeCalculationStrategyType;
+import main.java.ParkingLot.strategies.SlotAssignmentStrategy;
+
 import java.util.HashMap;
 import java.util.List;
 
@@ -9,6 +12,24 @@ public class ParkingLot {
     private List<ParkingFloor>  parkingFloors;
     private ParkingLotStatus parkingLotStatus;
     private HashMap<VehicleType,Integer> allowedvehiclesTypes;
+    private FeeCalculationStrategyType feeCalculationStrategyType;
+    private SlotAssignmentStrategy slotAssignmentStrategy;
+
+    public SlotAssignmentStrategy getSlotAssignmentStrategy() {
+        return slotAssignmentStrategy;
+    }
+
+    public void setSlotAssignmentStrategy(SlotAssignmentStrategy slotAssignmentStrategy) {
+        this.slotAssignmentStrategy = slotAssignmentStrategy;
+    }
+
+    public FeeCalculationStrategyType getFeeCalculationStrategyType() {
+        return feeCalculationStrategyType;
+    }
+
+    public void setFeeCalculationStrategyType(FeeCalculationStrategyType feeCalculationStrategyType) {
+        this.feeCalculationStrategyType = feeCalculationStrategyType;
+    }
 
     public List<Gate> getEntryGates() {
         return entryGates;
@@ -50,3 +71,7 @@ public class ParkingLot {
         this.allowedvehiclesTypes = allowedvehiclesTypes;
     }
 }
+
+
+
+// Whenever you decide use Hashmap , think if we should actually create a class Instead
